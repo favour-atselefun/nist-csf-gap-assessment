@@ -1,0 +1,7 @@
+Function,Current state (fictional evidence),Current maturity (0-4),12-month target,Prioritised remediation,Owner
+Govern,No named security owner; risk discussed only after incidents,1,3,Appoint accountable owner; quarterly risk review with partners; written risk appetite,Compliance Officer
+Identify,Asset list in spreadsheet; client data locations partly known,2,3,Maintain asset inventory from device management; data-flow map for client matters,IT Manager
+Protect,MFA on email/VPN; endpoint protection; patching SLA; training annual,3,3,MFA on all systems; password manager; quarterly phishing simulations,IT Manager
+Detect,Antivirus alerts reviewed ad hoc; no central log review,1,2,Centralise logs; weekly alert review rota; mailbox rule alerting,IT Manager
+Respond,Draft incident plan; contacts untested,1,3,Tabletop exercise; tested contact list; breach notification runbook,Compliance Officer
+Recover,Nightly backups; restores never tested,1,3,Immutable backups; quarterly restore test with evidence log,IT Manager
